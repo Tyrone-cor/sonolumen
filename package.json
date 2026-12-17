@@ -1,0 +1,33 @@
+{
+    "name": "sonolumen",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "tsc --noEmit && vite build",
+        "preview": "vite preview",
+        "test": "vitest run",
+        "test:browser": "node tests/browser.mjs && node tests/browser.mjs gl",
+        "test:sound": "node tests/sound.mjs",
+        "test:pyro": "node tests/pyro.mjs"
+    },
+    "dependencies": {
+        "@fontsource-variable/manrope": "^5.3.2",
+        "lucide-react": "^1.93.0",
+        "react": "^19.3.1",
+        "react-dom": "^19.3.1",
+        "three": "^0.187.0"
+    },
+    "devDependencies": {
+        "@types/node": "^26.6.12",
+        "@types/react": "^19.3.4",
+        "@types/react-dom": "^19.3.0",
+        "@types/three": "^0.187.0",
+        "playwright-core": "^1.66.0",
+        "prettier": "^3.10.3",
+        "typescript": "^7.0.2",
+        "vite": "^8.4.4",
+        "vitest": "^5.1.2"
+    }
+}
